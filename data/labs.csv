@@ -16,7 +16,7 @@ Qwen (Alibaba),fast-follower,https://qwenlm.github.io/blog/;https://github.com/Q
 Moonshot (Kimi),fast-follower,https://moonshotai.github.io/;https://github.com/MoonshotAI,2026-01-01,true
 Zhipu (Z.ai),fast-follower,https://z.ai/blog;https://github.com/zai-org,2026-01-01,true
 MiniMax,fast-follower,https://www.minimax.io/news;https://github.com/MiniMax-AI,2026-01-01,true
-Thinking Machines Lab,emerging,https://thinkingmachines.ai/news/;https://thinkingmachines.ai/blog/,2026-10-06,true
+Thinking Machines Lab,fast-follower,https://thinkingmachines.ai/news/;https://thinkingmachines.ai/blog/,2026-10-06,true
 Microsoft AI,fast-follower,https://microsoft.ai/news/;https://github.blog/changelog/,2026-10-06,true
 NVIDIA,fast-follower,https://blogs.nvidia.com/;https://developer.nvidia.com/blog/tag/nemotron/,2026-10-06,true
 Cohere,fast-follower,https://cohere.com/blog;https://docs.cohere.com/changelog,2026-10-06,true
@@ -28,3 +28,5 @@ ElevenLabs,media,https://elevenlabs.io/blog;https://elevenlabs.io/docs/changelog
 StepFun,fast-follower,https://static.stepfun.com/blog/step-3.5-flash/;https://huggingface.co/stepfun-ai,2026-10-06,true
 Reflection AI,emerging,https://reflection.ai/,2026-11-01,true
 Cloudflare,emerging,https://developers.cloudflare.com/changelog/;https://blog.cloudflare.com/,2026-11-01,true
+Sand AI,media,https://sand.ai/blog/magi-2/;https://sand.ai/research/;https://huggingface.co/sand-ai,2026-12-01,true
+Meituan LongCat,fast-follower,https://longcat.ai/blog/longcat-2.5/;https://longcat.chat/platform/docs/change-log;https://huggingface.co/meituan-longcat,2026-12-01,true
